@@ -1,0 +1,14 @@
+{
+  "repo": "github.com/shady831213/my-veryl-cells",
+  "projects": [
+    "common_cell",
+    "my_common_cell",
+    "my_common_cell_tests",
+    "my_generic_tech_cell",
+    "tech_cell_generic"
+  ],
+  "status": "active",
+  "registered_at": "2026-12-09T02:15:13Z",
+  "registered_by": "",
+  "last_verified": "2026-12-09T02:15:13Z"
+}
