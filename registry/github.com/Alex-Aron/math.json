@@ -1,0 +1,12 @@
+{
+  "repo": "github.com/Alex-Aron/math",
+  "projects": [
+    "bench_adder",
+    "bench_mul",
+    "math"
+  ],
+  "status": "active",
+  "registered_at": "2026-12-13T15:24:48Z",
+  "registered_by": "",
+  "last_verified": "2026-12-13T15:24:48Z"
+}
